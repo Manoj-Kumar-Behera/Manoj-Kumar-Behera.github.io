@@ -259,10 +259,11 @@ footer{padding:26px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 const $=id=>document.getElementById(id);
 
 /* role rotator */
-const roles=["Java Software Engineer","Java Analyst","Spring & Spring Boot Engineer","Microservices Builder","Legacy Modernizer","API Security Enthusiast"];
+const roles=["Java Software Engineer","Java Analyst","Spring & Spring Boot Engineer"];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let ri=0;const rot=$('rot');
-if(!reduce){let ci=roles[0].length,del=true;const tick=()=>{const w=roles[ri];if(del){ci--;rot.textContent=w.slice(0,ci);if(ci===0){del=false;ri=(ri+1)%roles.length}setTimeout(tick,ci===0?300:40)}else{ci++;rot.textContent=roles[ri].slice(0,ci);if(ci===roles[ri].length){del=true;setTimeout(tick,2200)}else setTimeout(tick,70)}};setTimeout(tick,2600)}
+if(reduce)setInterval(()=>{ri=(ri+1)%roles.length;rot.textContent=roles[ri]},2600);
+else{let ci=roles[0].length,del=true;const tick=()=>{const w=roles[ri];if(del){ci--;rot.textContent=w.slice(0,ci);if(ci===0){del=false;ri=(ri+1)%roles.length}setTimeout(tick,ci===0?300:40)}else{ci++;rot.textContent=roles[ri].slice(0,ci);if(ci===roles[ri].length){del=true;setTimeout(tick,2200)}else setTimeout(tick,70)}};setTimeout(tick,2600)}
 
 /* interactive map */
 const M={
