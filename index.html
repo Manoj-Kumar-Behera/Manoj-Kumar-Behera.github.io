@@ -222,7 +222,7 @@ footer{padding:26px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 </div></section>
 
 <section id="projects" class="band"><div class="wrap">
-<div class="rv"><h2>Projects</h2><p class="lede">Two projects, with the problem each one fixed and the steps I took.</p></div>
+<div class="rv"><h2>Projects</h2><p class="lede">Three projects, with the problem each one fixed and the steps I took.</p></div>
 <div class="projects" id="projs"></div>
 </div></section>
 
@@ -242,11 +242,9 @@ footer{padding:26px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 
 <section id="contact" class="band contact" style="padding-top:0"><div class="wrap"><div class="card rv">
 <h2>Let's work together</h2>
-<p class="lede">I'm looking for Java backend, Spring Boot and microservices roles. Remote, Bhubaneswar and Kolkata work for me, and I'm open to relocating.</p>
+<p class="lede">I'm looking for Java backend, Spring Boot and microservices roles. I'm open to remote work and to relocating.</p>
 <div class="clist">
 <div class="ci"><small>Email</small><a href="mailto:manoj.kumar.behera0202@gmail.com">manoj.kumar.behera0202@gmail.com</a></div>
-<div class="ci"><small>LinkedIn</small><a href="https://linkedin.com/in/mbehera02" target="_blank" rel="noopener">linkedin.com/in/mbehera02</a></div>
-<div class="ci"><small>Based in</small><span>Bhubaneswar, India</span></div>
 </div>
 <div class="btns"><a class="btn cv" href="Manoj_Kumar_Behera_Resume.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a><button class="btn ghostw" id="copy" type="button">Copy email</button></div><p id="copied" aria-live="polite" style="margin:12px 0 0"></p>
 </div></div></section>
@@ -270,7 +268,7 @@ api:{k:"Interface",t:"Built REST APIs",w:"Built and maintained Java and Spring a
 sec:{k:"Security",t:"Worked on API security",w:"Worked on authentication and role-based access control for the REST APIs.",h:"Worked with Spring Security and JWT tokens, with role rules applied the same way across services."},
 vault:{k:"Security",t:"Removed hardcoded secrets",w:"Moved passwords and keys out of a legacy codebase into a secrets vault.",h:"Built a CyberArk Conjur API client in Spring Boot that pulls secrets for each environment at runtime, so no plaintext credentials remain in config files."},
 cicd:{k:"Delivery",t:"Shipped to the cloud",w:"Deployed and supported Spring Boot apps on Oracle Cloud Infrastructure and Red Hat OpenShift.",h:"Maven builds, Jenkins CI/CD pipelines, Docker images and XL Deployment releases, working with the DevOps teams."},
-svc:{k:"Modernization · AI-assisted",t:"Found and fixed vulnerabilities with AI",w:"Upgraded legacy apps from Java 8 to Java 17, replaced deprecated libraries and fixed security vulnerabilities in large Spring Boot microservices.",h:"Snyk and SonarQube flag the issues. GitHub Copilot helps me understand each one and draft the fix or upgrade. I review every change myself and confirm it with JUnit tests and a fresh scan before it ships."},
+svc:{k:"Modernization · AI-assisted",t:"Found and fixed vulnerabilities with AI",w:"Upgraded legacy apps from Java 8 to Java 17, replaced deprecated libraries and fixed security vulnerabilities in large Spring Boot microservices.",h:"Snyk and SonarQube flag the issues. I wrote reusable agent skills so AI coding agents can trace and fix Snyk SCA findings, which cut remediation time by 50%. I review every change myself and confirm it with JUnit tests and a fresh scan before it ships."},
 ingest:{k:"Automation",t:"Automated file ingestion",w:"Replaced a daily manual file-loading job with an automated server-to-server transfer.",h:"A Spring Boot app that receives structured files, validates and processes them, and writes them to Oracle through REST APIs."},
 mon:{k:"Reliability",t:"Fixed production issues",w:"Resolved critical production incidents and found their root causes, so they didn't come back.",h:"Traced requests in Dynatrace, ran root cause analysis, tracked the work in ServiceNow and shipped the fixes."},
 db:{k:"Data",t:"Rewrote slow SQL",w:"Made database queries and data processing faster and more accurate on critical business workflows.",h:"Rewrote nested subqueries, removed redundant joins, added indexes, set up automatic purging of obsolete records, and checked every change against production data."}};
@@ -313,19 +311,20 @@ $('steps').innerHTML=steps.map(([t,p,d])=>`<div class="step glow rv">${ico(p)}<h
 /* experience tabs */
 const jobs=[
 {co:"Voya India",role:"Software Engineer",when:"May 2024 – Present",ctx:"Retirement services platform · Financial services",items:[
-["Modernized legacy Java applications","Used <b>GitHub Copilot</b> and <b>SonarQube</b> to find and replace deprecated libraries and close security vulnerabilities, bringing the apps up to industry security standards."],
-["Found and fixed vulnerabilities with AI","Ran <b>Snyk</b> and <b>SonarQube</b> scans to find vulnerable dependencies and risky code. Used <b>GitHub Copilot</b> to understand each finding and draft the refactor or library upgrade, then reviewed the change, tested it with <b>JUnit</b> and <b>Mockito</b>, and rescanned to confirm the fix."],
+["Modernized legacy Java applications","Used <b>GitHub Copilot</b> and <b>SonarQube</b> to remediate <b>80%</b> of deprecated libraries and close security vulnerabilities, bringing the apps up to industry security standards."],
+["Built AI agent skills for vulnerability fixes","Created reusable agent skills that let <b>AI coding agents</b> find and fix <b>Snyk SCA</b> (open-source dependency) vulnerabilities, cutting SCA remediation time by <b>50%</b>. Every fix is reviewed, tested with <b>JUnit</b> and <b>Mockito</b>, and rescanned."],
 ["Upgraded from Java 8 to Java 17","Moved the codebase to <b>Java 17</b> as part of the modernization work, updating code and dependencies to match."],
-["Refactored large Spring Boot microservices","Used <b>SonarQube</b> and <b>Snyk</b> findings to decide what to refactor, which made the APIs noticeably faster."],
+["Refactored large Spring Boot microservices","Optimized inefficient code paths and database calls, cutting API response time by <b>30%</b>."],
 ["Worked on REST API security","Worked on <b>Spring Security</b> with <b>JWT</b> authentication and <b>role-based access control</b> across services."],
-["Resolved critical production issues","Traced incidents in <b>Dynatrace</b>, ran <b>root cause analysis</b> and shipped lasting fixes, which reduced downtime."],
+["Resolved critical production issues","Traced incidents in <b>Dynatrace</b>, ran <b>root cause analysis</b> and shipped lasting fixes, reducing downtime by <b>30%</b>."],
 ["Deployed to the cloud","Deployed and supported Spring Boot apps on <b>Oracle Cloud Infrastructure</b> and <b>Red Hat OpenShift</b> with the DevOps teams."],
+["Documented application flows","Created visual flow diagrams and runbooks for <b>4 applications</b> with <b>GitHub Copilot</b>, giving the team a clearer view of app flows and support procedures."],
 ["Mentored the team","Ran <b>code reviews</b> and coached new team members on Spring Boot best practices and secure coding."]]},
 {co:"Cognizant",role:"Software Engineer",when:"Jul 2021 – May 2024",ctx:"Cognizant Technology Solutions · Kolkata",items:[
-["Built monitoring and analytics applications","Built and maintained Java and <b>Spring Framework</b> apps for real-time monitoring and analytics. Delivered many features and fixed production defects along the way."],
-["Automated server-to-server file ingestion","Built a <b>Spring Boot</b> app that validates, processes and saves structured files into <b>Oracle SQL</b> through <b>REST APIs</b>. It replaced daily manual loading and the support tickets that came with it."],
-["Tuned SQL and application logic","Optimized queries and code paths on critical endpoints, which made both the database and the APIs faster."],
-["Automated data cleanup","Set up automatic <b>purging of obsolete records</b>, which made data processing faster and kept the tables lean."]]}];
+["Built monitoring and analytics applications","Built and maintained Java and <b>Spring Framework</b> apps for real-time monitoring and analytics. Delivered <b>150+ features</b> and resolved <b>50+ production defects</b>."],
+["Automated server-to-server file ingestion","Built a <b>Spring Boot</b> app that validates, processes and saves structured files into <b>Oracle SQL</b> through <b>REST APIs</b>. It replaced daily manual loading and about <b>20 support tickets a month</b>."],
+["Tuned SQL and application logic","Optimized queries and code paths, improving response times by up to <b>80%</b> on the most critical endpoints."],
+["Automated data cleanup","Set up automatic <b>purging of obsolete records</b>, cutting batch job run time by <b>65%</b>."]]}];
 let cur=0;
 const drawTabs=()=>{
  $('tabs').innerHTML=jobs.map((j,i)=>`<button class="tab" role="tab" id="tab${i}" aria-selected="${i===cur}" data-i="${i}">${j.co}<small>${j.when}</small></button>`).join('');
@@ -341,8 +340,9 @@ $('panel').addEventListener('click',e=>{if(e.target.id!=='xall')return;const ds=
 
 /* projects */
 const projs=[
-{tag:"Voya India",t:"Conjur integration for secrets vaulting",w:"A legacy codebase kept credentials hardcoded in source and config, which exposed static keys.",steps:["Found every hardcoded credential in the legacy code","Moved each secret into the CyberArk Conjur vault","Built a Conjur API client in Spring Boot","Loaded secrets per environment at runtime","Removed all plaintext credentials from config files"],stack:["Java","Spring Boot","CyberArk Conjur"]},
-{tag:"Cognizant",t:"SQL rework for data integrity and performance",w:"Critical business workflows used slow, complicated legacy SQL that sometimes produced mismatched data.",steps:["Profiled the slowest queries in the critical workflows","Replaced nested subqueries with simpler queries","Removed redundant joins and added indexes","Found the causes of data mismatches with cross-functional teams","Checked every new query against production data, with no data lost"],stack:["Oracle SQL","Java","Spring Boot"]}];
+{tag:"Voya India",t:"AI agent skills for Snyk SCA remediation",w:"Fixing vulnerable open-source dependencies by hand was slow and repetitive.",steps:["Scan Maven dependencies with Snyk","Trace vulnerable direct and transitive libraries","Triage findings by severity","Pick the minimal secure upgrade","Verify every agent fix with a rebuild, unit tests and a Snyk re-scan before code review"],stack:["Snyk","GitHub Copilot","Maven","Java"]},
+{tag:"Voya India",t:"Conjur integration for secrets vaulting",w:"A legacy codebase kept credentials hardcoded in source and config, which exposed static keys.",steps:["Found every hardcoded credential in the legacy code","Moved each secret into the CyberArk Conjur vault","Built a Conjur API client in Spring Boot","Loaded secrets per environment at runtime","Removed all plaintext credentials from config files, resolving 200+ vulnerabilities in each of 2 applications"],stack:["Java","Spring Boot","CyberArk Conjur"]},
+{tag:"Cognizant",t:"SQL rework for data integrity and performance",w:"Critical business workflows used slow, complicated legacy SQL that sometimes produced mismatched data.",steps:["Profiled the slowest queries in the critical workflows","Replaced nested subqueries with simpler queries","Removed redundant joins and added indexes","Found the causes of data mismatches with cross-functional teams","Checked every new query against production data, with no data lost, cutting SQL processing time by 30%"],stack:["Oracle SQL","Java","Spring Boot"]}];
 $('projs').innerHTML=projs.map(p=>`<article class="proj glow rv"><span class="tag">${p.tag}</span><h3>${p.t}</h3><p class="what">${p.w}</p><ol class="track">${p.steps.map(s=>`<li>${s}</li>`).join('')}</ol><div class="chips">${p.stack.map(s=>`<span class="chip">${s}</span>`).join('')}</div></article>`).join('');
 
 /* skills explorer */
@@ -372,6 +372,7 @@ const S=[
 ["JUnit & Mockito","Quality","I write unit tests with mocks before refactoring so nothing breaks."],
 ["Dynatrace","Quality","I trace production incidents in Dynatrace and run root cause analysis."],
 ["GitHub Copilot","Quality","I use it to understand Snyk and SonarQube findings, draft fixes and speed up refactoring. I review and test every change myself. I'm also certified in AI Copilot Literacy."],
+["AI agent skills","Quality","I author agent skills that let AI coding agents find and fix Snyk SCA vulnerabilities, cutting remediation time by 50%."],
 ["Agile / Scrum","Quality","I work in sprints with planning, reviews and cross-functional teams."]];
 const cats=["All",...new Set(S.map(s=>s[1]))];
 let cat="All",sel="Spring Boot",q="";
